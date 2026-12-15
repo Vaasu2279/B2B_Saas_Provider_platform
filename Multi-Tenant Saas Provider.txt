@@ -1,6 +1,6 @@
 # Multi-Tenant Employee Management SaaS
 
-A B2B SaaS where each company registers, manages its own employees, departments and leave requests, and can never see another company's data.
+A B2B SaaS where each company registers, manages its own employees, departments and employees leave requests, and can never see another company's data.
 
 ## Screenshots
 
